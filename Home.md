@@ -5,4 +5,4 @@ Application credentials can be obtained [at Authentiq](https://www.authentiq.com
 This wiki consists of the following sections:
 
 * [Installation and basic usage](https://github.com/AuthentiqID/passport-authentiq/wiki/Installation-and-basic-usage)
-* [Scopes, redirect uri configuration and response data](https://github.com/AuthentiqID/passport-authentiq/wiki/Scopes,-redirect-URI-configuration-and-responses)
+* [Scopes and response data](https://github.com/AuthentiqID/passport-authentiq/wiki/Scopes-and-responses)
