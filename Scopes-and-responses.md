@@ -8,31 +8,31 @@ Available scopes are:
 - `phone` providing `phone` and additionally `phone_type` and `phone_number_verified`
 - `address` providing `address` with the following format: 
 ```javascript
-        "address": {
-            "country": "declared country",
-            "formatted": "formatted declared address",
-            "locality": "declared city/locality",
-            "postal_code": "declared postcode",
-            "state": "declared state",
-            "street_address": "declared address"
-        }
+"address": {
+    "country": "declared country",
+    "formatted": "formatted declared address",
+    "locality": "declared city/locality",
+    "postal_code": "declared postcode",
+    "state": "declared state",
+    "street_address": "declared address"
+}
 ```
 - `aq:location` providing `aq:location` (geo coordinates and address from a reverse lookup) with the following format: 
 ```javascript
-        "aq:location": {
-            "accuracy": accuracy,
-            "address": {
-                "country": "located country",
-                "formatted": "formatted located address",
-                "locality": "located city",
-                "postal_code": "located postal code",
-                "street_address": "located street address"
-            },
-            "altitude": alt,
-            "latitude": lat,
-            "longitude": lon,
-            "speed": speed
-        },
+"aq:location": {
+    "accuracy": accuracy,
+    "address": {
+        "country": "located country",
+        "formatted": "formatted located address",
+        "locality": "located city",
+        "postal_code": "located postal code",
+        "street_address": "located street address"
+    },
+    "altitude": alt,
+    "latitude": lat,
+    "longitude": lon,
+    "speed": speed
+}
 ```
 - `aq:push` to request permission to sign in via Push Notifications in the Authentiq ID app
 
