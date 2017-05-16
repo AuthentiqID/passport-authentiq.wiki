@@ -34,7 +34,7 @@ The strategy also requires a `verify` callback, which receives the access token.
 The `verify` callback must call `done` providing a user to complete authentication.
 
 ```js
-var AuthentiqIDStrategy = require('passport-authentiqid').Strategy;
+var AuthentiqIDStrategy = require('passport-authentiq').Strategy;
 
 passport.use(new AuthentiqStrategy({
                          clientID: 'Authentiq Client ID',
