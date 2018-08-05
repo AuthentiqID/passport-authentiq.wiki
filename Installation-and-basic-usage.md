@@ -19,7 +19,7 @@ configure a callback URL which matches the route in your application.
 
 #### Configure Strategy
 
-The AuthentiqID authentication strategy authenticates users that use the AuthentiqID mobile application by using
+The Authentiq authentication strategy authenticates users that use the AuthentiqID mobile application by using
 OpenID Connect, which is an identity layer on top of the OAuth 2.0 protocol.
 
 The _clientID_ and _clientSecret_ are obtained when creating an application on the [Authentiq Dashboard](https://dashboard.authentiq.com) 
@@ -34,7 +34,7 @@ The strategy also requires a `verify` callback, which receives the access token.
 The `verify` callback must call `done` providing a user to complete authentication.
 
 ```js
-var AuthentiqIDStrategy = require('passport-authentiq').Strategy;
+var AuthentiqStrategy = require('passport-authentiq').Strategy;
 
 passport.use(new AuthentiqStrategy({
                          clientID: 'Authentiq Client ID',
